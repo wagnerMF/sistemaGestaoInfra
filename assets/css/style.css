@@ -1,0 +1,14 @@
+body{
+    background:#f4f6f9;
+}
+
+.card-dashboard{
+    border:none;
+    border-radius:15px;
+    box-shadow:0 2px 10px rgba(0,0,0,.1);
+}
+
+.titulo-pagina{
+    font-weight:700;
+    margin-bottom:25px;
+}
